@@ -10,4 +10,4 @@ Starts/stops a reaction poll Usage example (time argument is optional, 60s is th
 
 ![Commands](https://i.imgur.com/yoIdrXo.jpg)
 
-![Output](https://i.imgur.com/oiZ1FNI)
+![Output](https://i.imgur.com/oiZ1FNI.jpg)
