@@ -8,6 +8,6 @@ Starts/stops a reaction poll Usage example (time argument is optional, 60s is th
 
 []rpoll stop
 
-![Commands](https://imgur.com/yoIdrXo)
+![Commands](https://i.imgur.com/yoIdrXo.jpg)
 
 ![Output](https://imgur.com/oiZ1FNI)
